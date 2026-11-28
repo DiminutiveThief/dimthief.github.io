@@ -1,25 +1,65 @@
-h1 {
-
+#my_css {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 
 
     margin-top: 0px;
+
     margin-bottom: 10px;
-
-
-
-
 }
+
 
 #dim_thief {
     margin-top: 0px;
-    height: 70px;
+
 
     margin-bottom: 5px;
     text-align: center;
     vertical-align: top;
     background-color: rgb(215, 176, 215);
     background-size: cover;
+}
+
+#dim_thief h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+    font-weight: 500;
+    margin-top: 0px;
+    margin-bottom: 10px;
+
+
+
+}
+
+.btn-primary:hover,
+.btn-primary_2:hover {
+    background-color: #aa6ec8 !important;
+
+
+}
+
+.btn-primary {
+    background-color: rgb(215, 176, 215);
+    color: black;
+    border: black;
+
+
+}
+
+.btn-primary_2 {
+    background-color: rgb(215, 176, 215);
+    color: black;
+    border: black;
+    width: 300px;
+
+
+}
+
+.btn-primary:active,
+.btn-primary_2:hover {
+
+    border-color: #000000 !important;
+    color: #ffffff !important;
+    transition: color 0.5s;
 }
 
 .info_team {
@@ -39,6 +79,11 @@ h1 {
     margin-left: 20px;
     border-radius: 20px;
     transition: box-shadow 0.3s;
+}
+
+#img_miller {
+    width: 200%;
+    display: grid;
 }
 
 #abyssal_icon:hover {
@@ -85,18 +130,38 @@ h1 {
 
 h2 {
     text-align: center;
-    border-radius: 10;
+    border-radius: 10px;
     border-color: aliceblue;
     box-sizing: content-box;
-    height: 10;
+
+    width: 1000px;
+    margin-left: 250px;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    width: 10;
+
 
 
 }
 
+.btn-primary_header {
+    text-align: center;
+    border-radius: 10;
+    border-color: aliceblue;
+    box-sizing: content-box;
+    height: 50px;
+    width: 1000px;
+    margin-left: 250px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.card-body_2 {
+    width: 1000px;
+    margin-left: 250px;
+    text-align: center;
+}
+
 text {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 12px;
 }
 
 body {
@@ -105,6 +170,7 @@ body {
     margin-left: 0px;
     margin-right: 0px;
     max-width: 1700px;
+
 
 }
 
@@ -127,6 +193,7 @@ body {
     border-radius: 20px;
 
 
+
 }
 
 .bottom {
@@ -143,6 +210,10 @@ body {
     display: grid;
     place-items: center;
 
+}
+
+.links th {
+    padding-right: 50px;
 }
 
 .links table {
@@ -184,12 +255,16 @@ body {
 
     display: grid;
     place-items: center;
-    border-spacing: 140px 18px;
+
     text-align: center;
 
     /* padding: 50px 50px 50px 50px;*/
 
 
+}
+
+.samples th {
+    border-spacing: 140px 18px;
 }
 
 a {
@@ -202,6 +277,34 @@ a:hover {
 }
 
 .row_header {
+
+    background-color: rgb(195, 188, 188);
+
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 20px;
+
+}
+
+.row {
+    margin-bottom: 15px;
+}
+
+
+
+.row_header a {
+    padding-top: 60px;
+}
+
+.heading_angel {
+    font-size: 20px;
+    font-weight: lighter;
+    text-align: center;
+    margin-left: 20px;
+    margin-right: 20px
+}
+
+#row_header {
 
     background-color: rgb(195, 188, 188);
 
@@ -220,6 +323,24 @@ a:hover {
     width: 320px;
     height: 230px;
 
+}
+
+.btn-primary-links {
+    background-color: rgb(215, 176, 215);
+}
+
+.btn-primary-links:hover {
+    background-color: #aa6ec8 !important;
+
+
+}
+
+.link_text:hover {
+    color: white;
+}
+
+.link_text {
+    transition: color 0.3s;
 }
 
 .link_thing img {
@@ -249,7 +370,7 @@ a:hover {
 .image_test {
     position: relative;
     width: 50%;
-    transition: transform 0.3s, bottom 0.3s;
+    transition: transform 0.3s, bottom 0.3s, left 0.3s, right 0.3s;
 
 
 
@@ -264,16 +385,24 @@ a:hover {
 
 }
 
+iframe {
+    width: 440px;
+    height: 234px;
+}
+
 .image_test:hover {
     transform: scale(1.4);
     bottom: 10px;
-
+    z-index: 999;
+    right: 10px;
+    left: 10px;
 }
 
 .samplemillers {
 
-    display: block;
-    width: 100%;
+    display: grid;
+    width: 200%;
+    height: 200%;
 
 }
 
@@ -395,6 +524,11 @@ a:hover {
     border-radius: 10px;
 }
 
+.reel_placeholder {
+    display: flex;
+    justify-content: center;
+}
+
 html,
 body {
     overscroll-behavior-x: none;
@@ -406,8 +540,7 @@ body {
 }
 
 .contentblock {
-    height: 25%;
-    width: 30%;
+
 
     /*background-color: antiquewhite;*/
 
@@ -416,6 +549,9 @@ body {
     justify-content: center;
 }
 
+#editing_work_music {
+    margin-bottom: 20px;
+}
 
 .contentblock img {
 
@@ -434,11 +570,28 @@ body {
     display: inline-block;
 }
 
-.gamercontent {
+#editing_work_music {
+    text-align: center;
+    border-radius: 10px;
+    font-size: 40px;
+    padding-bottom: 20px;
+    box-sizing: content-box;
+    height: 50px;
     width: 1000px;
-    margin-left: 300px;
+    background-color: #ac85b6;
+    margin-left: 250px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+.gamercontent {
+    width: 1800px;
+
+
     display: flex;
 
+
+    align-content: space-between;
 }
 
 p {
@@ -452,22 +605,75 @@ p {
     position: absolute;
     width: 250px;
     padding-top: 20px;
-    height: 300px;
+
     top: 350px;
     margin-left: 10px;
     border-radius: 10px;
     text-align: center;
     font-size: 18px;
     background-color: #1348777c;
+    padding-bottom: 20px;
 
 
 
 }
 
+
 .hi_text {
     margin-left: 20px;
     margin-right: 20px;
     margin-top: 10px;
+
+}
+
+.carousel-control-next {
+    height: 90%;
+    width: 25%;
+}
+
+.carousel-control-prev {
+    height: 90%;
+    width: 25%;
+}
+
+#carouselExample {
+    height: 25%;
+
+
+}
+
+.carousel_slide:hover {
+    transform: scale(1.4);
+    bottom: 10px;
+    z-index: 999;
+    right: 10px;
+    left: 10px;
+}
+
+.carousel-item {}
+
+.carousel-item img {
+    border-radius: 20px;
+    height: 250px;
+
+    align-content: center;
+    border: 2px black solid;
+}
+
+#carouselExample3:hover,
+#carouselExample4:hover,
+#carouselExample2:hover {
+    transform: scale(1.4);
+    bottom: 10px;
+    z-index: 999;
+    right: 10px;
+    left: 10px;
+}
+
+#carouselExample3,
+#carouselExample4,
+#carouselExample2 {
+    transition: transform 0.3s
 }
 
 
@@ -508,7 +714,7 @@ p {
 
 
 #music {
-    margin-top: 200px;
+    margin-top: 20px;
     background-color: gray;
     border-radius: 20px;
 
@@ -625,7 +831,16 @@ audio {
         overflow-x: auto;
     }
 
+    .samples text {
+        font-size: 10px;
+    }
+
     .row_header {
+        font-size: 20px;
+
+    }
+
+    #text {
         font-size: 20px;
 
     }
@@ -730,5 +945,29 @@ audio {
 
     #special_knife_desc {
         margin-right: 10px;
+    }
+
+    .collapsible {
+        background-color: #777;
+        color: white;
+        cursor: pointer;
+        padding: 18px;
+        width: 100%;
+        border: none;
+        text-align: left;
+        outline: none;
+        font-size: 15px;
+    }
+
+    .active,
+    .collapsible:hover {
+        background-color: #555;
+    }
+
+    .content {
+        padding: 0 18px;
+        display: none;
+        overflow: hidden;
+        background-color: #f1f1f1;
     }
 }
